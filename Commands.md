@@ -6,7 +6,7 @@ Creating a faction- `/f create <faction name>`
 
 # Basic user management
 Inviting a user (requires)- `/f invite add <player name>`
-<player name>: the name of the player you want to invite
+\<player name>: the name of the player you want to invite
 
 Joining a faction (requires an invite)- `/f join <faction name>`
-<faction name>- the name of the faction you want to join
+\<faction name>- the name of the faction you want to join
